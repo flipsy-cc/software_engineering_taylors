@@ -2,7 +2,7 @@
 
 Group project for **ITS 610204 / ITS 64604 Principles of Software Engineering**, Taylor's University, September 2026.
 
-Uni Guide is a smart campus guide for students, lecturers and admins: campus map and routes, timetable, exam and deadline reminders, lecturer announcements and class cancellation alerts. The prototype is a high-fidelity clickable prototype built in Figma.
+Uni Guide is a smart campus guide for students, lecturers and admins: campus map and routes, timetable, exam and deadline reminders, lecturer announcements and class cancellation alerts. The screens were designed in Figma and delivered as a high-fidelity clickable HTML prototype ([Final/UniGuide_Prototype.html](Final/UniGuide_Prototype.html)).
 
 ## Team
 
@@ -28,7 +28,7 @@ Kim (Developer – Architecture & design) is no longer in the group as of 30 Nov
 | [Requirements](Requirements) | Functional and non-functional requirements, use case diagram and descriptions |
 | [Design](Design) | Architecture, class, sequence and data diagrams, user flow, wireframes, prototype screens |
 | [Test](Test) | Test plan, test cases, test results, traceability matrix |
-| [Final](Final) | Final report, presentation slides, final prototype link |
+| [Final](Final) | Final report, presentation slides, final clickable prototype |
 
 ## How to add your work
 
