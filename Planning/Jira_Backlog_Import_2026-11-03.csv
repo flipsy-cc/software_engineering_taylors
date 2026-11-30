@@ -1,0 +1,198 @@
+Issue ID,Parent ID,Issue Type,Summary,Description,Priority,Story Points,Sprint,Assignee,Due Date,Labels
+1,,Epic,Account and access,Login and role-based access (FR01).,High,,,,,
+2,,Epic,Campus navigation,"Map, search, routes and room details (FR02–FR04).",High,,,,,
+3,,Epic,Schedule and reminders,"Timetable, exams and deadlines (FR05–FR06).",High,,,,,
+4,,Epic,Announcements and admin,"Lecturer announcements, cancellation alerts, admin publishing (FR07, FR21).",High,,,,,
+5,,Epic,Academic records,"Attendance, grades and progress (FR08–FR09).",Medium,,,,,
+6,,Epic,Campus life,"Events, Campus Talk, bus, food (FR10–FR14).",Medium,,,,,
+7,,Epic,Campus services and support,"Bookings, library, tuition, lost and found, maintenance, help desk (FR15–FR20).",Low,,,,,
+8,,Epic,Project deliverables,"Diagrams, testing, report and presentation for the group assignment.",High,,,,,
+9,1,Story,FR01: To log in with my university credentials,"As a student, lecturer or admin, I want to log in with my university credentials so that only I can see my personal data.
+
+Acceptance criteria:
+- Login screen with ID and password fields
+- Error message for wrong credentials
+- After login each role lands on its own home screen
+
+Requirement: FR01. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,2,Sprint 2,Kim,2026-11-15,"FR01,must"
+10,2,Story,FR02: To see an interactive campus map,"As a student, I want to see an interactive campus map so that I can find buildings, classrooms, libraries, cafés and offices.
+
+Acceptance criteria:
+- Map shows all main buildings and facilities
+- Tapping a place opens its details
+
+Requirement: FR02. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,5,Sprint 2,Khant,2026-11-15,"FR02,must"
+11,2,Story,FR03: To search for a place by name or room code and get a route,"As a student, I want to search for a place by name or room code and get a route so that I reach my class on time.
+
+Acceptance criteria:
+- Search by name or code
+- Route shown on the map
+- Accessible route option
+
+Requirement: FR03. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,5,Sprint 2,Khant,2026-11-15,"FR03,must"
+12,3,Story,FR05: To see my timetable in a daily and weekly view,"As a student, I want to see my timetable in a daily and weekly view so that I know where and when my classes are.
+
+Acceptance criteria:
+- Daily and weekly view
+- Each class shows its room
+- Tapping the room opens the route
+
+Requirement: FR05. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,3,Sprint 2,Khant,2026-11-15,"FR05,must"
+13,3,Story,FR06: To see exam dates and assignment deadlines with reminders,"As a student, I want to see exam dates and assignment deadlines with reminders so that I never miss a deadline.
+
+Acceptance criteria:
+- List of upcoming exams and deadlines
+- Reminder notification shown before the date
+
+Requirement: FR06. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,3,Sprint 2,Khant,2026-11-15,"FR06,must"
+14,4,Story,FR07: To receive lecturers' announcements and class cancellation alerts,"As a student, I want to receive lecturers' announcements and class cancellation alerts so that I don't go to a cancelled class.
+
+Acceptance criteria:
+- Alert appears as a notification
+- Announcement list per module
+
+Requirement: FR07. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,3,Sprint 2,Kim,2026-11-15,"FR07,must"
+15,4,Story,FR21: To publish announcements and events and update campus data,"As a admin or lecturer, I want to publish announcements and events and update campus data so that students always get correct information.
+
+Acceptance criteria:
+- Form to write and publish an announcement
+- Choose target module or all students
+- Edit a place on the map
+
+Requirement: FR21. Delivered as high-fidelity Figma screens linked in the clickable prototype.",High,3,Sprint 2,Kim,2026-11-15,"FR21,must"
+16,2,Story,FR04: To see classroom and lecture hall details,"As a student, I want to see classroom and lecture hall details so that I know the floor, capacity and equipment.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR04. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,2,,,,"FR04,backlog"
+17,5,Story,FR08: To see my attendance percentage per module,"As a student, I want to see my attendance percentage per module so that I stay above the minimum.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR08. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,2,,,,"FR08,backlog"
+18,5,Story,FR09: To see my grades and academic progress,"As a student, I want to see my grades and academic progress so that I can track my performance.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR09. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,3,,,,"FR09,backlog"
+19,6,Story,FR10: To browse campus events and save them,"As a student, I want to browse campus events and save them so that I don't miss events I care about.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR10. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,2,,,,"FR10,backlog"
+20,6,Story,FR11: To chat in Campus Talk with students of the same module,"As a student, I want to chat in Campus Talk with students of the same module so that we can help each other.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR11. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,5,,,,"FR11,backlog"
+21,6,Story,FR12: To see the campus bus schedule,"As a student, I want to see the campus bus schedule so that I can plan my trip to campus.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR12. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,2,,,,"FR12,backlog"
+22,6,Story,FR13: To see the live location of campus buses,"As a student, I want to see the live location of campus buses so that I know when the bus arrives.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR13. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,5,,,,"FR13,backlog"
+23,6,Story,FR14: To see cafeteria menus and rate food outlets,"As a student, I want to see cafeteria menus and rate food outlets so that I can choose where to eat.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR14. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,3,,,,"FR14,backlog"
+24,7,Story,FR15: To book a study room and see live availability,"As a student, I want to book a study room and see live availability so that I always find a place to study.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR15. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Medium,3,,,,"FR15,backlog"
+25,7,Story,FR16: To search the library catalogue and reserve a book,"As a student, I want to search the library catalogue and reserve a book so that I can borrow books easily.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR16. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,3,,,,"FR16,backlog"
+26,7,Story,FR17: To see my tuition fee amounts and due dates,"As a student, I want to see my tuition fee amounts and due dates so that I pay on time.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR17. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,1,,,,"FR17,backlog"
+27,7,Story,FR18: To report lost or found items with photo and location,"As a student, I want to report lost or found items with photo and location so that items get back to their owners.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR18. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,3,,,,"FR18,backlog"
+28,7,Story,FR19: To report a maintenance issue at a location,"As a student, I want to report a maintenance issue at a location so that problems get fixed quickly.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR19. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,2,,,,"FR19,backlog"
+29,7,Story,FR20: To ask the help desk a question and track it,"As a student, I want to ask the help desk a question and track it so that I get support without queuing.
+
+Acceptance criteria:
+- Screen designed in Figma
+- Linked into the prototype flow
+
+Requirement: FR20. Delivered as high-fidelity Figma screens linked in the clickable prototype.",Low,3,,,,"FR20,backlog"
+30,8,Task,"Set up GitHub repo with SDLC folders (Planning, Requirements, Design, Test, Final)",,High,,Sprint 1,Luka,2026-11-04,deliverable
+31,8,Task,Create Jira sprints and import backlog,,High,,Sprint 1,Luka,2026-11-04,deliverable
+32,8,Task,Finalise FR/NFR list with IDs and MoSCoW priority,,High,,Sprint 1,Anushi,2026-11-06,deliverable
+33,8,Task,Refine user stories and acceptance criteria; team estimates story points,,Medium,,Sprint 1,Anushi,2026-11-06,deliverable
+34,8,Task,Write domain justification (why Smart Campus / Uni Guide),,Medium,,Sprint 1,Anushi,2026-11-08,deliverable
+35,8,Task,"Draw use case diagram (all actors, use cases, include/extend)",,High,,Sprint 1,Mihrab,2026-11-08,deliverable
+36,8,Task,Write use case descriptions for all Must-have use cases,,High,,Sprint 1,Mihrab,2026-11-08,deliverable
+37,8,Task,Wireframes for all Must-have screens,,High,,Sprint 1,Khant,2026-11-08,deliverable
+38,8,Task,"Style guide: colours, fonts, components",,Medium,,Sprint 1,Khant,2026-11-08,deliverable
+39,8,Task,Draft system architecture diagram,,Medium,,Sprint 1,Kim,2026-11-08,deliverable
+40,8,Task,Draft class diagram,,Medium,,Sprint 1,Kim,2026-11-08,deliverable
+41,8,Task,"Sprint 1 planning, review and retro; save notes and board screenshot",,Medium,,Sprint 1,Luka,2026-11-08,deliverable
+42,8,Task,User flow diagram linking all screens,,Medium,,Sprint 2,Kim,2026-11-12,deliverable
+43,8,Task,"Sequence diagrams for 2–3 key flows (login, route search, announcement)",,Medium,,Sprint 2,Kim,2026-11-15,deliverable
+44,8,Task,Data model (ERD),,Medium,,Sprint 2,Kim,2026-11-15,deliverable
+45,8,Task,Link all screens into the clickable high-fidelity prototype,,High,,Sprint 2,Khant,2026-11-15,deliverable
+46,8,Task,Test plan for prototype testing,,Medium,,Sprint 2,Mihrab,2026-11-12,deliverable
+47,8,Task,Traceability matrix v1 (requirement → use case → screen),,Medium,,Sprint 2,Mihrab,2026-11-12,deliverable
+48,8,Task,Test cases incl. user-centred tasks for the prototype,,High,,Sprint 2,Mihrab,2026-11-15,deliverable
+49,8,Task,"Draft report sections 3 Abstract, 4 Introduction, 6 Requirement Specification",,Medium,,Sprint 2,Anushi,2026-11-15,deliverable
+50,8,Task,Draft check-in: everyone shares current work,,Medium,,Sprint 2,Luka,2026-11-12,deliverable
+51,8,Task,"Sprint 2 planning, review and retro; save notes and board screenshot",,Medium,,Sprint 2,Luka,2026-11-15,deliverable
+52,8,Task,Run prototype tests with at least 3 users and log results,,High,,Sprint 3,Mihrab,2026-11-17,deliverable
+53,8,Task,Fix prototype issues found in testing,,High,,Sprint 3,Khant,2026-11-18,deliverable
+54,8,Task,Review Anushi's draft and send feedback,,Medium,,Sprint 3,Luka,2026-11-17,deliverable
+55,8,Task,Review Luka's draft and send feedback,,Medium,,Sprint 3,Khant,2026-11-17,deliverable
+56,8,Task,Review Khant's draft and send feedback,,Medium,,Sprint 3,Kim,2026-11-17,deliverable
+57,8,Task,Review Kim's draft and send feedback,,Medium,,Sprint 3,Mihrab,2026-11-17,deliverable
+58,8,Task,Review Mihrab's draft and send feedback,,Medium,,Sprint 3,Anushi,2026-11-17,deliverable
+59,8,Task,"Hand in final sections 3, 4, 6 (FR/NFR) + Jira backlog screenshot, contribution paragraph and 1–2 slides",,High,,Sprint 3,Anushi,2026-11-18,deliverable
+60,8,Task,"Hand in final sections 6 (use cases), 9 Testing, traceability matrix, contribution paragraph and 1–2 slides",,High,,Sprint 3,Mihrab,2026-11-18,deliverable
+61,8,Task,"Hand in final sections 7 (UI), 8 Prototype Implementation + screen exports + Figma link, contribution paragraph and 1–2 slides",,High,,Sprint 3,Khant,2026-11-18,deliverable
+62,8,Task,"Hand in final sections 7 Architecture & Design + diagram files, contribution paragraph and 1–2 slides",,High,,Sprint 3,Kim,2026-11-18,deliverable
+63,8,Task,"Write sections 5 Methodology, 10 Supporting Evidence, 11 Reflections, 12 Conclusion",,Medium,,Sprint 3,Luka,2026-11-21,deliverable
+64,8,Task,"Compile and polish final report (cover, contents, declaration, rubric)",,High,,Sprint 3,Luka,2026-11-21,deliverable
+65,8,Task,Build final presentation slides,,Medium,,Sprint 3,Luka,2026-11-21,deliverable
+66,8,Task,Team review of final report and slides,,High,,Sprint 3,Luka,2026-11-22,deliverable
+67,8,Task,Rehearse presentation and demo of prototype and tools,,Medium,,Sprint 3,Luka,2026-11-23,deliverable
