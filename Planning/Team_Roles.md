@@ -1,9 +1,14 @@
 # Team roles
 
-| Name | Student ID | Scrum role | Responsibilities | Reviews the work of |
-| --- | --- | --- | --- | --- |
-| Anushi | | Product Owner | FR/NFR, product backlog, domain justification, abstract, introduction | Mihrab |
-| Luka | | Scrum Master | Sprint events, Jira, GitHub, methodology, evidence, reflections, report compilation | Anushi |
-| Khant | | Developer – UI/UX | Wireframes, style guide, high-fidelity Figma prototype, prototype implementation section | Luka |
-| Kim | | Developer – Architecture & design | Architecture, class and sequence diagrams, ERD, user flow, 3 prototype screens | Khant |
-| Mihrab | | Developer – Modelling & testing | Use case diagram and descriptions, test plan, test cases and results, traceability matrix | Kim |
+Final team after the change on 30 Nov 2026. Student IDs are kept out of this public repository.
+
+| Name | Scrum role | Responsibilities |
+| --- | --- | --- |
+| Anushi | Product Owner | FR/NFR with MoSCoW priority, product backlog, introduction, abstract, use case descriptions UC04–UC05, test plan, test cases, traceability matrix |
+| Luka | Scrum Master | Sprint events, Jira, GitHub, use case diagram, use case descriptions UC01, UC07, UC08, architecture diagram, methodology, testing results, evidence, reflections, report compilation, slides |
+| Khant | Developer – UI/UX | Wireframes, style guide, high-fidelity Figma design, prototype, use case descriptions UC02, UC03, UC06, user tests and fixes |
+| Mihrab | Developer – Modelling & testing | Modelling and testing support, user tests |
+
+Kim (Developer – Architecture & design) is no longer in the group as of 30 Nov 2026. His open tasks were taken over by Luka; the class diagram, sequence diagrams and ERD were cut from scope.
+
+The original role plan from the kick-off is in `Meeting_Notes/2026-10-29_Kickoff_Meeting.md`.

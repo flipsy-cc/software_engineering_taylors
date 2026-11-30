@@ -8,11 +8,12 @@ Uni Guide is a smart campus guide for students, lecturers and admins: campus map
 
 | Name | Scrum role | Main responsibility |
 | --- | --- | --- |
-| Anushi | Product Owner | Requirements, product backlog, introduction |
-| Luka | Scrum Master | Process, Jira, GitHub, report compilation |
-| Khant | Developer – UI/UX | Wireframes, high-fidelity Figma prototype |
-| Kim | Developer – Architecture & design | Architecture, class, sequence and data diagrams |
-| Mihrab | Developer – Modelling & testing | Use cases, test plan and results, traceability |
+| Anushi | Product Owner | Requirements (FR/NFR, MoSCoW), product backlog, introduction, test plan, test cases, traceability matrix |
+| Luka | Scrum Master | Sprint events, Jira, GitHub, use case diagram, architecture, report compilation and slides |
+| Khant | Developer – UI/UX | Wireframes, style guide, high-fidelity Figma design, prototype, user tests |
+| Mihrab | Developer – Modelling & testing | Modelling and testing support |
+
+Kim (Developer – Architecture & design) is no longer in the group as of 30 Nov 2026; his tasks were taken over by Luka.
 
 ## Links
 
