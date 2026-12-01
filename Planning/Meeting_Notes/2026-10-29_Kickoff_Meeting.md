@@ -54,7 +54,7 @@ Question for the lecturer (Dr Din):
 - What is the final prototype? *(Answered later: a clickable high-fidelity prototype in a UI/UX tool such as Figma is accepted, no coding needed.)*
 
 ## First requirements draft
-Draft assuming Uni Guide is a smart campus guide app (navigation, rooms, facilities, events) for students, lecturers and admins. This draft was superseded the same week by the Requirements Review (`Requirements/Requirements_Review_2026-10-29.md`), which merged everyone's ideas into FR01–FR21 and NFR01–NFR10.
+Draft assuming Uni Guide is a smart campus guide app (navigation, rooms, facilities, events) for students, lecturers and admins. This draft was superseded the same week by the Requirements Review (`Requirements/2026-10-29_Requirements_Review.md`), which merged everyone's ideas into FR01–FR21 and NFR01–NFR10.
 
 ### Functional requirements
 | ID | Requirement | Priority |

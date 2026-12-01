@@ -1,15 +1,13 @@
 # Design
 
-| File | Owner | Due |
+| File | Contents | Owner |
 | --- | --- | --- |
-| `Diagrams/7_Architecture_vN` | Kim | draft 8 Nov |
-| `Diagrams/7_ClassDiagram_vN` | Kim | draft 8 Nov |
-| `Diagrams/7_UserFlow_vN` | Kim | 12 Nov |
-| `Diagrams/7_Sequence_<flow>_vN` (2–3 key flows) | Kim | 15 Nov |
-| `Diagrams/7_ERD_vN` | Kim | 15 Nov |
-| `Wireframes/` – all Must-have screens | Khant | 8 Nov |
-| `7_StyleGuide_vN` – colours, fonts, components | Khant | 8 Nov |
-| `Prototype_Screens/` – PNG export of every hi-fi screen | Khant, Kim | 15 Nov |
-| `Figma_Prototype_Link.md` | Khant | 15 Nov |
+| `Diagrams/7_Architecture_v1.drawio` + `.png` | Layered system architecture (report Figure 7.1) | Luka |
+| `Diagrams/7_Sequence_SearchRoute_v1` + `.png` | Sequence diagram: search place and get route (report Figure 7.2) | Mihrab |
+| `Diagrams/7_UserFlow_v1` + `.png` | User flow linking the prototype screens | Luka |
+| `Wireframes/` | Low-fidelity wireframes of the Must-have screens | Khant |
+| `7_StyleGuide_v1` | Colours, fonts and components | Khant |
+| `Prototype_Screens/` | Figma progress and final prototype screens, `YYYY-MM-DD_<Stage>_<Screen>.png` | Khant, Luka |
+| `Figma_Prototype_Link.md` | Link to the Figma design | Khant |
 
-Upload each diagram as tool file + PNG.
+Upload each diagram as tool file + PNG. The class diagram and ERD were cut from scope on 30 Nov 2026.

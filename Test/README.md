@@ -1,9 +1,10 @@
 # Test
 
-| File | Owner | Due |
+| File | Contents | Owner |
 | --- | --- | --- |
-| `9_TestPlan_vN` – scope, approach, test users, schedule | Mihrab | 12 Nov |
-| `Test_Cases.csv` – test cases with expected and actual results | Mihrab | 15 Nov (results 17 Nov) |
-| `Traceability_Matrix.csv` – requirement → use case → screen → test case | Mihrab | v1 12 Nov, final 18 Nov |
+| `9_TestPlan_v1` | Scope, approach, test users, schedule, pass criteria | Anushi |
+| `Test_Cases.csv` | Test cases with expected and actual results | Anushi (test cases), Khant and Mihrab (results) |
+| `Traceability_Matrix.csv` | Requirement → use case → user story → prototype screen → test case | Anushi |
+| `Test_Results/` | One results table per test round, `YYYY-MM-DD_User_Tests` | Khant, Mihrab |
 
-Tests are run on the Figma prototype with at least 3 users. Record what was fixed after testing.
+Tests are run on the clickable prototype (`Final/UniGuide_Prototype.html`) with at least 3 first-time users. Record what was fixed after testing.
